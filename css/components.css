@@ -1,0 +1,171 @@
+/* ===== Category Button ===== */
+.category-btn {
+    padding: 10px 20px;
+    border: 2px solid var(--color-coffee);
+    background: transparent;
+    color: var(--color-coffee);
+    font-size: var(--font-size-base);
+    font-weight: 500;
+    border-radius: var(--radius-xl);
+    transition: var(--transition-base);
+    white-space: nowrap;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: var(--color-coffee);
+    color: var(--color-white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(111, 78, 55, 0.3);
+}
+
+/* ===== Menu Item Card ===== */
+.menu-item {
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-lg);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-base);
+}
+
+.menu-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.menu-item__info {
+    flex: 1;
+}
+
+.menu-item__name {
+    font-size: var(--font-size-md);
+    font-weight: 600;
+    color: var(--color-black);
+    margin-bottom: var(--spacing-xs);
+}
+
+.menu-item__desc {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray);
+    line-height: 1.4;
+}
+
+.menu-item__action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--spacing-sm);
+}
+
+.menu-item__price {
+    font-size: var(--font-size-md);
+    font-weight: 700;
+    color: var(--color-coffee);
+}
+
+/* ===== Add Button ===== */
+.add-btn {
+    padding: 8px 16px;
+    background: linear-gradient(135deg, var(--color-coffee) 0%, var(--color-coffee-dark) 100%);
+    color: var(--color-white);
+    border-radius: var(--radius-lg);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    transition: var(--transition-base);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.add-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(111, 78, 55, 0.4);
+}
+
+.add-btn:active {
+    transform: scale(0.95);
+}
+
+.add-btn.added {
+    background: linear-gradient(135deg, var(--color-success) 0%, var(--color-success-dark) 100%);
+}
+
+.add-btn__qty {
+    background: var(--color-cream);
+    color: var(--color-coffee);
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+/* ===== Floating Button ===== */
+.floating-btn {
+    position: fixed;
+    bottom: var(--spacing-2xl);
+    right: var(--spacing-2xl);
+    z-index: var(--z-floating);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 24px;
+    background: linear-gradient(135deg, var(--color-whatsapp) 0%, var(--color-whatsapp-dark) 100%);
+    color: var(--color-white);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    box-shadow: var(--shadow-wa);
+    transition: var(--transition-base);
+}
+
+.floating-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 32px rgba(37, 211, 102, 0.5);
+}
+
+.floating-btn:active {
+    transform: scale(0.95);
+}
+
+.floating-btn__icon {
+    font-size: var(--font-size-lg);
+}
+
+.floating-btn__badge {
+    background: var(--color-white);
+    color: var(--color-whatsapp-dark);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    min-width: 24px;
+    text-align: center;
+    transition: var(--transition-fast);
+}
+
+/* ===== Toast ===== */
+.toast {
+    position: fixed;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--color-black);
+    color: var(--color-white);
+    padding: 12px 24px;
+    border-radius: var(--radius-xl);
+    font-size: var(--font-size-base);
+    font-weight: 500;
+    opacity: 0;
+    transition: var(--transition-base);
+    z-index: var(--z-toast);
+    white-space: nowrap;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}

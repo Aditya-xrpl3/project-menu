@@ -1,0 +1,58 @@
+/* ===== CSS Variables & Design Tokens ===== */
+:root {
+    /* Colors */
+    --color-white: #FFFFFF;
+    --color-cream: #FDF6EC;
+    --color-cream-dark: #F5EDE0;
+    --color-coffee: #6F4E37;
+    --color-coffee-light: #8B6B4F;
+    --color-coffee-dark: #5A3E2B;
+    --color-black: #1A1A1A;
+    --color-gray: #666666;
+    --color-gray-light: #999999;
+    --color-success: #4CAF50;
+    --color-success-dark: #388E3C;
+    --color-whatsapp: #25D366;
+    --color-whatsapp-dark: #128C7E;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
+    --shadow-wa: 0 6px 24px rgba(37, 211, 102, 0.4);
+
+    /* Typography */
+    --font-family: 'Poppins', sans-serif;
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.8rem;
+    --font-size-base: 0.875rem;
+    --font-size-md: 1rem;
+    --font-size-lg: 1.25rem;
+    --font-size-xl: 1.5rem;
+    --font-size-2xl: 1.75rem;
+
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 16px;
+    --spacing-xl: 20px;
+    --spacing-2xl: 24px;
+    --spacing-3xl: 32px;
+
+    /* Border Radius */
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 20px;
+    --radius-xl: 25px;
+    --radius-full: 50px;
+
+    /* Transitions */
+    --transition-base: all 0.3s ease;
+    --transition-fast: all 0.15s ease;
+
+    /* Z-Index */
+    --z-nav: 100;
+    --z-floating: 200;
+    --z-toast: 300;
+}
